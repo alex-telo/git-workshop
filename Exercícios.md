@@ -18,3 +18,4 @@
 2. Criar um Pull Request com a nova branch com a main como destino
 3. Na branch nova, fazer rebase com a main
 4. Aceitar o Pull Request
+5. Criar um Pull Request novo para a main do repositório original
