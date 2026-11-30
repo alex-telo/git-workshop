@@ -11,3 +11,10 @@
 1. Criar um remote chamado "cliente"
 2. Criar uma branch nova com o novo remote associado
 3. Aplicar o commit "cherry-pick me" da branch "cherry-pick" na branch atual
+
+## Pull Request e Rebase
+
+1. Na branch main, criar um commit novo
+2. Criar um Pull Request com a nova branch com a main como destino
+3. Na branch nova, fazer rebase com a main
+4. Aceitar o Pull Request
