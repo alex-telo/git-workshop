@@ -17,6 +17,7 @@
 
 1. Na branch main, criar um commit novo
 2. Criar um Pull Request com a nova branch com a main como destino
-3. Na branch nova, fazer rebase com a main
-4. Aceitar o Pull Request
-5. Criar um Pull Request novo para a main do repositório original
+3. Na branch nova, criar um commit que altere o mesmo ficheiro (com modificação diferente)
+4. Fazer rebase da main, resolvendo o conflito
+5. Aceitar o Pull Request
+6. Criar um Pull Request novo para a main do repositório original
