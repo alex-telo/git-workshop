@@ -5,6 +5,7 @@
 1. Criar um fork do repositório ADICIONAR LINK com todas as branches
 2. Fazer clone do fork do repositório localmente
 3. Criar um commit com um alteração e fazer push
+4. Criar uma branch nova e dar push
 
 ## Comandos Avançados
 
