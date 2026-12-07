@@ -21,3 +21,9 @@
 4. Fazer rebase da main, resolvendo o conflito
 5. Aceitar o Pull Request
 6. Criar um Pull Request novo para a main do repositório original
+
+## Integrações GitHub/Gitea
+
+1. Na raiz do repositório abrir o ficheiro action.yaml e copiar o script
+2. Criar uma Action com colando o script e modificar para que saia a cada push na branch main
+3. Criar um commit na branch main e dar push

@@ -1,0 +1,9 @@
+name: Hello World
+description: Prints Hello, world!
+
+runs:
+  using: composite
+  steps:
+    - name: Say hello
+      run: echo "Hello, world!"
+      shell: bash
